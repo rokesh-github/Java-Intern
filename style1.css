@@ -1,0 +1,9 @@
+.skill{
+    list-style: square;
+}
+.right{
+    width: 45%;
+    background: aqua;
+    padding: 30px;
+    color: black;
+}
