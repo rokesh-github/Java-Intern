@@ -1,0 +1,17 @@
+
+.profile{
+    display: flex;
+    justify-content: center;
+}
+.profile img{
+    height: 140px;
+    width: 150px;
+    border-radius: 100%;
+    object-fit: cover;
+}
+.title{
+    text-align: center;
+}
+.title h3{
+    margin-top: 0%;
+}

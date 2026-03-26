@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions
+    </title>
+</head>
+<body>
+    <script>
+
+        //object
+
+        const student = {
+            name: "Rokesh",
+            age: 21,
+            course:"MCA",
+            isPassed: true
+        };
+        
+        console.log(student.age);
+        console.log(student.course);
+        console.log(student["name"]);
+
+        student.job="Devp";
+        console.log(student.job);
+
+        for(let key in student)
+        {
+            console.log(key + ":" + student[key]);
+        }
+
+
+        //spread with array 
+        
+        const arr1 =[1,2,3,4,45,6,7,8,,89,];
+        const arr2 =[4,5];
+
+        const all = [...arr1,...arr2];
+        console.log(all);
+
+
+
+        const arr3 =[1,2,3,4,5];
+        const arr4=[1,100,]
+
+        function jesh()
+        {
+            
+        }
+    </script>
+</body>
+</html>
